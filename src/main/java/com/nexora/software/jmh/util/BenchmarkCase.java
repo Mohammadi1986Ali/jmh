@@ -1,4 +1,4 @@
-package com.ai4everyone.tutorial.jmh.util;
+package com.nexora.software.jmh.util;
 
 import org.openjdk.jmh.annotations.*;
 import org.openjdk.jmh.infra.Blackhole;

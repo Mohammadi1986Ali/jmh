@@ -1,4 +1,4 @@
-package com.ai4everyone.tutorial.jmh;
+package com.nexora.software.jmh;
 
 import org.junit.jupiter.api.Test;
 
